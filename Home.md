@@ -1,4 +1,4 @@
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v1.4%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v1.4%20adopted-ff69b4.svg)](../blob/master/CODE_OF_CONDUCT.md)
 
 ([Français](#Bienvenue))
 
@@ -12,7 +12,7 @@ Welcome to the Contribution documentation for GCWeb! The objective here is to ma
 5. How to document your contribution
 
 ______________________
-[![Pacte des contributeurs](https://img.shields.io/badge/Pacte%20des%20contributeurs-v1.4%20adoptée-ff69b4.svg)](CODE_OF_CONDUCT.md)
+[![Pacte des contributeurs](https://img.shields.io/badge/Pacte%20des%20contributeurs-v1.4%20adoptée-ff69b4.svg)](../blob/master/CODE_OF_CONDUCT.md)
 
 ([English](#Welcome))
 
