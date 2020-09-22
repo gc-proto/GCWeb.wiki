@@ -1,3 +1,4 @@
+![Git workflow that will help you contribute to GCWeb](https://buddy.works/blog/thumbnails/5-git-workflows.png)
 ## Fork and merge
 ### How it works
 * Rather than everyone working off `wet-boew/gcweb` repo, every developer should work on their own server-side repo.
