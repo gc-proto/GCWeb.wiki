@@ -1,11 +1,17 @@
+## Getting started
 [GCWeb](https://github.com/wet-boew/GCWeb) is a pretty cool open source project. It is share on GitHub, which is a Git repository web-based hosting service which offers all of the functionality of Git as well as adding many of it’s own features.
 
-## In this tutorial we are going to discuss:
-* How to install `git` and `node`
-* How to fork the GCWeb repository
-* How to install all the GCWeb dependacies (`./script/setup`)
+Before you begin:
 
-## Let's get started:
+* This site is powered by Node.js. Check to see if you're on the [version of node we support](contributing/development.md).
+* Have you read the [code of conduct](CODE_OF_CONDUCT.md)?
+* Check out the [existing issues](https://github.com/gitwet-boew/gcweb/issues) and see if we [accept contributions](#types-of-contributions-memo) for your type of issue.
+
+
+## In this tutorial we are going to discuss:
+* How to install `git`, `node.js` and `java developer kit`
+* How to fork the GCWeb repository
+* How to install all the GCWeb dependacies (`/script/setup`)
 
 ### Step 1 - How to install `git`
 
@@ -33,7 +39,7 @@ There are several ways to install Git on a Mac. The easiest is probably to insta
 
 If you don’t have it installed already, it will prompt you to install it.
 
-> **Note**: Installing Xcode and Xcode Command Line Tools make take several hours to download and install altogether. Arm yourself with a lot of patience.
+> **Note**: Installing Xcode **and** Xcode Command Line Tools make take several hours to download and install altogether. Arm yourself with a lot of patience.
 
 Option 2
 
@@ -63,6 +69,12 @@ Download the Node.js source code or a pre-built installer for your platform at h
 
 * [Node v10.x (recommended)](https://nodejs.org/dist/latest-v10.x/)
 
+### Step 4 - Install `java developer kit`
+
+Download the Java Developer Kit (legacy) at https://www.oracle.com/java/technologies/javase/jdk13-archive-downloads.html
+
+* [Java Developer Kit 13.x (recommended)](https://www.oracle.com/java/technologies/javase/jdk13-archive-downloads.html)
+
 ### Step 3 - Fork the GCWeb repository
 Go to `https://github.com/wet-boew/GCWeb` and click on `Fork` on the top right corner.
 
@@ -77,10 +89,9 @@ Clone the newly created repository to your workspace may be in VS Code or the co
 
 [[img/install-gcweb-3.png]]
 
-### Step 5 - Install GCWeb dependacies
+### Step 5 - Install GCWeb dependencies
 Once done cloning on your part, we need to install all the dependencies to run GCWeb locally.
 
-Run `./script/setup` from the GCWeb directory in your command line console.
+Run `/script/setup` from the GCWeb directory in your command line console.
 Run `grunt` to build the project. You may run `grunt --help` to see the build target descriptions.
 The latest files will now be compiled to the `dist/` folder.
-
