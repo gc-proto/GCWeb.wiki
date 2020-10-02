@@ -5,7 +5,7 @@
 # Welcome
 Welcome to the Contribution documentation for GCWeb! The objective here is to make it easy for anyone to contribute to the GCWeb repo.
 
-1. How to install GCWeb
+1. [How to install GCWeb](./How-to-install-GCWeb)
 2. Useful tools
 3. GCWeb folder structure
 4. Git workflow
